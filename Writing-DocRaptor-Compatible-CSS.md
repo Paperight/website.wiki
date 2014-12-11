@@ -7,53 +7,53 @@ There are two resources for doing this:
 
 ### For margins (space for watermarking):
 
-@page {
-size: A4;
-margin: 40pt 25pt 20pt 30pt;
-}
+`@page {`
+`size: A4;`
+`margin: 40pt 25pt 20pt 30pt;`
+`}`
 
 ### For page numbering:
 
-@page front {
-margin: 0;
-}
+`@page front {`
+`margin: 0;`
+`}`
 
-@page main {
-@bottom {
-content: counter(page)
-}
-}
+`@page main {`
+`@bottom {`
+`content: counter(page)`
+`}`
+`}`
 
-front {
-margin: 0;
-padding: 0;
-page: front;
-}
+`front {`
+`margin: 0;`
+`padding: 0;`
+`page: front;`
+`}`
 
-.pagenum {
-float: right;
-color: grey;
-}
+`.pagenum {`
+`float: right;`
+`color: grey;`
+`}`
 
 ### For footnotes:
 
-@page {
-@footnotes {
-border-top: solid black thin;
-padding-top: 8pt;
-margin: 12pt
-}
-}
+`@page {`
+`@footnotes {`
+`border-top: solid black thin;`
+`padding-top: 8pt;`
+`margin: 12pt`
+`}`
+`}`
 
-.fn {
-float: footnote;
-counter-increment: footnote;
-font-size: 87%;
-}
+`.fn {`
+`float: footnote;`
+`counter-increment: footnote;`
+`font-size: 87%;`
+`}`
 
-.fn::footnote-call {
-content: counter (footnote);
-font-size: 83%;
-vertical-align: super;
-line-height: none;
-}
+`.fn::footnote-call {`
+`content: counter (footnote);`
+`font-size: 83%;`
+`vertical-align: super;`
+`line-height: none;`
+`}`
