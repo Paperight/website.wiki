@@ -1,0 +1,1 @@
+The Paperight project is managed by [Arthur Attwell](http://arthurattwell.com) at [Electric Book Works](http://electricbookworks.com). Read the [Paperight story](http://story.paperight.com) or visit [the blog](http://blog.paperight.com).
