@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+This wiki explains how a Paperight website works. We're still working on it. Paperight.com was a site for publishers and print shops to sell print-outs of books to customers on demand. (See the [story](http://story.paperight.com) and the [blog](http://blog.paperight.com).) The code for our site is open, so (with some development expertise) you can set up your own Paperight network for selling books.
