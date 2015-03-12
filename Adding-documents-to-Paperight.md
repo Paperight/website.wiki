@@ -14,7 +14,20 @@ Make the corrections to the CSV before re-uploading the it. Repeat the process u
 
 ## 2. By individual upload
 
-On the server click "New Product" under "Products". Fill out all of the information relating to the book you are uploading. The "Availability" drop down menu should say "On Sale" and the check boxes for Disabled, Publisher Inactive, and Supports Ads should remain unchecked. Once all of the info has been filled out click "Reset page extent and update".
+On the server click "New Product" under "Products". Fill out all of the information relating to the book you are uploading. 
+
+Select the availability of the item from the drop down menu. You can choose to make the item available as “On Sale” or “Embargoed”. If you select “On Sale” users of the site will be able to see the product page, download a preview, and buy the product. If you select “Embargoed” users will still be able to see the product page but they will not be able to purchase the product. They will see a notice saying “We're sorry, This book is not for sale at the moment. Please contact us if you need more information.” 
+
+Next you can select whether this is a premium product or not. 
+
+If you decide you want to upload the product to the site but don't want it to be visible to users you can tick the “Disabled” tick box. If at some point you decide you want to make this product available for download you simply have to uncheck this option. 
+
+If a publisher is inactive you can check the "Publisher inactive" box. This has the same effect as disabling the product.
+
+If the full text of this product is not available for download, and it is only available for photocopy licence you need to check the box which says “Photocopy licence”
+
+Fill in the rest of the metadata and when you are done click "Reset page extent and update"
+
 
 ## 3. Using the Bulk Uploader
 
