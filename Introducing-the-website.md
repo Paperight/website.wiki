@@ -1,1 +1,0 @@
-The layout of the Paperight homepage allows you to browse for books, search for books, make legal photocopies, sign-up for – or log in to – your account, and find your nearest outlet. It also lists some of our bestselling books, right there on the home page, to make it really easy for you to find books that your customers would love.
