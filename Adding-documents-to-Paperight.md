@@ -110,6 +110,6 @@ Jacket image file associated with this record will be `9780801448157.jpg/png`.
 COPYRIGHT_STATUS,,IDENTIFIER, IDENTIFIER_TYPE, //snipped CSV header
 , 9780801448157, ISBN, //snipped other fields
 
-Product ownership
+##Product ownership
 
 Once the upload is complete you need to assign the uploaded books to their respective publishers. Still on the server, click on "Product Ownership" under "Products" search for the publisher. Select the correct publisher. Scroll down. Under "assigned products" you will see a list of books that belong to that publisher that are already on the site. Scroll further down to "unassigned products". Select the books from the list that belong to the publisher you have selected, and click "assign". Those titles will move up to "assigned products". Do this for all of the books you have just uploaded so that no books are left unassigned.
