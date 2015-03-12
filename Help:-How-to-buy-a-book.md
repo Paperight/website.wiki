@@ -1,10 +1,10 @@
-##Here are three steps to buying a book you see on the website:
+###Here are three steps to buying a book you see on the website:
 
 *Find your nearest or cheapest outlet (here is a map).
 *Order and pay at the outlet you choose.
 *Collect your book when it’s printed.
 
-##How it works
+###How it works
 
 Books can be printed for you at any member outlet. Outlets can be any copy shop, printer or other organisation. They must register on the website to use the service.
 
