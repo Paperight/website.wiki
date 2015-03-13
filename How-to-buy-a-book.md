@@ -10,4 +10,6 @@ Books can be printed for you at any member outlet. Outlets can be any copy shop,
 
 Each outlet sets their own prices for printing books. The website gives you a cost estimate for each book at each outlet, so that you can browse for the best price and location.
 
+![Head First Excel](http://help.paperight.com/wp-content/uploads/2014/11/20141117_map_hfexcel_printing-press.png)
+
 Since each outlet is different, you must contact them directly to confirm pricing, payment details, and when your book will be ready.
