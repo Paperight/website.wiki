@@ -4,13 +4,13 @@ We’ll start by covering the basics of how to sign up on the website. Then, we 
 
 ###Registering
 
-Do you want to be a Paperight outlet? The first thing you are going to need to do is register with Paperight. This section takes you through the registration process step by step.
+Do you want to be an outlet? The first thing you are going to need to do is register with the webiste. This section takes you through the registration process step by step.
 
 **Step 1: Go to the website home page**
 
 ![Home page](http://help.paperight.com/wp-content/uploads/2012/07/Capture2.jpg)
 
-**Step 2: Click on the button that says “register”.**
+**Step 2: Click on the button that says “register your business”.**
 
 ![Registration button](http://help.paperight.com/wp-content/uploads/2012/07/Capture1.jpg)
  
