@@ -1,3 +1,5 @@
+As soon as a new poster has been designed it is [posted on the Paperight blog](http://blog.paperight.com/category/content-on-paperight/outlet-posters-content-on-paperight/). To download the poster, simply click on it. Once it has downloaded you can print it out and display it in your shop. If you are on our mailing list we will also send you an email with the poster attached every two weeks. 
+
 The best outlets advertise with posters. Here is a selection of posters for our most exciting and high-value products that you can customise and stick up in your shop.
 
 Simply click on the image of the poster you want to access a high-res .pdf file of the design.
