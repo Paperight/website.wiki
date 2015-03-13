@@ -10,7 +10,7 @@ These documents can be very long. It is best to print the document out on double
 
 If you only have one printer, try to time your printing of big files so that printing a large PDF won’t interrupt your services to your other customers.
 
-*Tip: Your best indicator of whether or not a Paperight document might take longer for your printer to prepare than normal is the PDF’s file size, not the number of pages it has. The bigger the file size, the longer it will take to print.*
+***Tip:*** *Your best indicator of whether or not a document might take longer for your printer to prepare than normal is the PDF’s file size, not the number of pages it has. The bigger the file size, the longer it will take to print.*
 
 If you are able to bind the document, offer this to your customers.
 
