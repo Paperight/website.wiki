@@ -18,7 +18,7 @@ You will be taken to the registration page so that you can register as an outlet
 
 **Step 3: Fill out the online registration form.**
 
-Below is the registration page, where you sign up to be a Paperight outlet. We need your details before you can print out any of our documents. This information helps us to know who you are, where you are, and how we can contact you. It also tells us where to send the documents that you order from us, and lets us stay in contact with you so that we can give you the best service possible.
+Below is the registration page, where you sign up to be an outlet. We need your details before you can print out any of our documents. This information helps us to know who you are, where you are, and how we can contact you. It also tells us where to send the documents that you order from us, and lets us stay in contact with you so that we can give you the best service possible.
 
 ![Registration form](http://help.paperight.com/wp-content/uploads/2012/07/registration-page.jpg)
 
@@ -36,7 +36,7 @@ By checking either of these boxes and completing the registration process you ar
 
 **Step 3b: Fill in, and then confirm, your e-mail address.**
 
-You can fill in your personal email address here if you want, but we recommend using an email address specific to your business or workplace, if you have one, as in future you will use this email address to log in to your Paperight account. You will have to fill it in twice to make sure that it’s correct.
+You can fill in your personal email address here if you want, but we recommend using an email address specific to your business or workplace, if you have one, as in future you will use this email address to log in to your account. You will have to fill it in twice to make sure that it’s correct.
 
 **Step 3c: Fill in your first name, and then your last name.**
 
@@ -52,7 +52,7 @@ This should be the registered name of your business for our official records.
 
 **Step 3f: Fill in your business’s website address.**
 
-If your business has a website, then fill it in here. We would love to visit it to learn more about you. And we’ll include it when we list you as a Paperight outlet, so customers can find you.
+If your business has a website, then fill it in here. We would love to visit it to learn more about you. And we’ll include it when we list you as an outlet, so customers can find you.
 
 **Step 3g: Describe your business in one sentence.**
 
