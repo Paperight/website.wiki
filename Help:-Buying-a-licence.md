@@ -2,6 +2,8 @@ Once you have found the book that you want to print, or copy, you will need to b
 
 This video shows the process of buying a license, and downloading the PDF. To see the exact steps, follow the instructions below.
 
+![Printing a book video](https://youtu.be/TTPt7F_Cqjc)
+
 Step 1: Select the book you wish to print out.
 
 You can do this either by clicking on the “View product” button, or by clicking on the book’s title.
