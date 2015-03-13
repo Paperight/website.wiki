@@ -1,8 +1,6 @@
 Once you have found the book that you want to print, or copy, you will need to buy a licence so that you can either download the document and print it out, or make a legal copy of a book you already have.
 
-This video shows the process of buying a license, and downloading the PDF. To see the exact steps, follow the instructions below.
-
-[![Buying a licence](http://img.youtube.com/vi/https://youtu.be/TTPt7F_Cqjc.jpg)](http://www.youtube.com/watch?v=https://youtu.be/TTPt7F_Cqjc)
+This [video](https://youtu.be/TTPt7F_Cqjc) shows the process of buying a license, and downloading the PDF. To see the exact steps, follow the instructions below.
 
 Step 1: Select the book you wish to print out.
 
