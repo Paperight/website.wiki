@@ -2,13 +2,13 @@ Once you have found the book that you want to print, or copy, you will need to b
 
 This [video](https://youtu.be/TTPt7F_Cqjc) shows the process of buying a license, and downloading the PDF. To see the exact steps, follow the instructions below.
 
-Step 1: Select the book you wish to print out.
+**Step 1: Select the book you wish to print out.**
 
 You can do this either by clicking on the “View product” button, or by clicking on the book’s title.
 
 ![Buying a licence A](http://help.paperight.com/wp-content/uploads/2012/07/buying-a-license_a.jpg)
 
-Step 2: Fill in your customer’s name and telephone number.
+**Step 2: Fill in your customer’s name and telephone number.**
 
 The website requires both your customer’s full name and telephone number.
 
@@ -18,7 +18,7 @@ We do this for a number of reasons. Firstly, we put this information on every pa
 
 Lastly, this information can be very valuable for your own marketing strategies. (See the section “How to use Paperight to grow your business” for more information.)
 
-Step 3: Ask your customer how many copies they want.
+**Step 3: Ask your customer how many copies they want.**
 
 By default, the product page will be set so that you will order only one copy of a product at a time. If your customer wants more than one copy of their chosen product, input the amount of copies that they would like in the “How many copies do they need?” box, either by typing it in, or by clicking the “+” and “–” arrows on either side of the box.
 
@@ -26,7 +26,7 @@ By default, the product page will be set so that you will order only one copy of
 
 Please note: a licence fee is charged for every copy of the document that they order.
 
-Step 4: Ask your customer if they want 1 page or 2 pages printed on each side of their sheets.
+**Step 4: Ask your customer if they want 1 page or 2 pages printed on each side of their sheets.**
 
 Many documents are only available as a print out on A4 with two pages printed on each side – this is called “Two-Up”. There are some documents that are available as one page per side of paper, or “One-Up”. Where this choice is given, One-Up will have a bigger font, but will take up more pages. You can ask your customer which they would prefer. Once the customer has chosen which they would prefer, click the corresponding button. The one you have selected will turn green.
 
@@ -60,9 +60,9 @@ When you click ‘Okay’, the document will then be automatically prepared for 
 
 It is recommended that you ask your customer to pay for the document before you download it to your computer, either by cash, card, or whatever other means you prefer. A document cannot be cancelled or refunded after you have downloaded the prepared document, so having the customer pay for it now guarantees against them ordering a product and not paying for it later once it’s printed.
 
-* **Cancelling a licence** *
+***Cancelling a licence***
 
-If for any reason your customer does not want the document they ordered, or if they change their mind about any of the details about it, you can still cancel the licence at any time between clicking the “Buy now” button and downloading the document. To cancel the licence simply click the cancel button next to the download button for that order, before you have downloaded the document.
+*If for any reason your customer does not want the document they ordered, or if they change their mind about any of the details about it, you can still cancel the licence at any time between clicking the “Buy now” button and downloading the document. To cancel the licence simply click the cancel button next to the download button for that order, before you have downloaded the document.*
 
 ![cancelling-license](http://help.paperight.com/wp-content/uploads/2012/07/cancelling-license.jpg)
 
@@ -72,4 +72,4 @@ Once the document had been prepared for your customer, a “Download” button w
 
 Once it is finished downloading, the document is ready to print!
 
-Please note: You are allowed to click the “Download” button, and therefore download the prepared document, only once.
+**Please note: You are allowed to click the “Download” button, and therefore download the prepared document, only once.**
