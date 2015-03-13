@@ -4,7 +4,7 @@ No matter what the reason you offer this service to your customers, it can becom
 
 In addition to attracting new customers, this service can also be used to better tailor your business’s services to your customers’ needs, to improve the way you advertise and to improve your customer service.
 
-**Advertising your Paperight service**
+**Advertising your print-on-demand service**
 
 The website offers a wide range of books and documents that will appeal to almost any kind of customer you can think of. But your customers have to know which books are on offer in order for them to want to use your business to buy books.
 
@@ -12,7 +12,7 @@ You can tell your customers about the kinds of books they can buy in three ways:
 
 1.You can put a poster up in the window or on the wall of your store, so that your customers can see the books that are on offer, or so that they can learn about any special offers or promotions.
 
-2.You can tell customers about certain books yourself. For example, if you see a matric student using your internet services for their schoolwork, you can tell them that they can also buy matric past papers from you through Paperight.
+2.You can tell customers about certain books yourself. For example, if you see a matric student using your internet services for their schoolwork, you can tell them that they can also buy matric past papers from you through the website.
 
 3.You can invite customers to browse the website at your internet café so that they can explore our library of books for themselves.
 
