@@ -12,7 +12,7 @@ You get more publications to more people, increase much needed access to books, 
 
 Here is more you should know:
 
-- [What do publishers earn?]()
+- [What do publishers earn?](https://github.com/Paperight/website/wiki/What-do-publishers-earn%3F)
 - [How are publishers paid?]()
 - [What does an outlet’s customer pay for a print out?]()
 - [What do Paperight print-outs look like?]()
