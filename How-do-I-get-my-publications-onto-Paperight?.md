@@ -10,6 +10,6 @@ If you like, you can break your publications up into smaller, separate documents
 
 **If you’re only listing your titles with us for copy-licensing then we just need the cover image and metadata.**
 
-When you first register with Paperight as a publisher, we will send you our easy, standard metadata spreadsheet to fill in for your books.
+When you first register as a publisher, we will send you our easy, standard metadata spreadsheet to fill in for your books.
 
 For technically advanced publishers: if your metadata is already available by API, just let us know where to access it – then you only need to put the identifiers and rights fees on the spreadsheet, or include these in your feed.
