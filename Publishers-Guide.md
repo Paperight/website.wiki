@@ -13,9 +13,9 @@ You get more publications to more people, increase much needed access to books, 
 Here is more you should know:
 
 - [What do publishers earn?](https://github.com/Paperight/website/wiki/What-do-publishers-earn%3F)
-- [How are publishers paid?]()
-- [What does an outlet’s customer pay for a print out?]()
-- [What do Paperight print-outs look like?]()
-- [How do I get my publications onto Paperight?]()
-- [What about the publisher’s copyright?]()
+- [How are publishers paid?](https://github.com/Paperight/website/wiki/How-are-publishers-paid%3F)
+- [What does an outlet’s customer pay for a print out?](https://github.com/Paperight/website/wiki/What-does-an-outlet%E2%80%99s-customer-pay-for-a-print-out%3F)
+- [What do Paperight print-outs look like?](https://github.com/Paperight/website/wiki/What-do-Paperight-print-outs-look-like%3F)
+- [How do I get my publications onto Paperight?](https://github.com/Paperight/website/wiki/How-do-I-get-my-publications-onto-Paperight%3F)
+- [What about the publisher’s copyright?](https://github.com/Paperight/website/wiki/What-about-the-publisher%E2%80%99s-copyright%3F)
 
