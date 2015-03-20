@@ -7,7 +7,7 @@ You can either view the range on this page by clicking "Search", or you can down
 From this you will be able to see:
 - Which titles where bought
 - On what date the titles were bought
-- At which outlet did the sale take place
+- At which outlet the sale take place
 - Which publisher owns the title
 - In what format the title was downloaded (eg. A4 or A5)
 - How many copies were bought
