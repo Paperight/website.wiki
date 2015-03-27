@@ -72,6 +72,7 @@ In the Spring-Batch-Core library’s root folder from the Maven dependencies, lo
 ### Server
 
 | Property | Value
+|---|---
 | base.url | The base URL for the server e.g. http://localhost:8090/server
 | rest.username | Username for REST authentication
 | rest.password | Password for REST authentication
