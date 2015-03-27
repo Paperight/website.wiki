@@ -110,6 +110,7 @@ In the Spring-Batch-Core library’s root folder from the Maven dependencies, lo
 ### Website
 
 | Property | Value
+|---|---
 | base.url | The base URL for the website e.g. http://localhost:8080/website
 | server.rest.host | The base URL for the server e.g. http://localhost:8090/server
 | server.rest.username | Username for server REST authentication
@@ -137,6 +138,7 @@ In the Spring-Batch-Core library’s root folder from the Maven dependencies, lo
 ### Server
 
 | Property | Value
+|---|---
 | jdbc.driver.className | com.mysql.jdbc.Driver
 | jdbc.url | The URL to the local database e.g. jdbc:mysql://localhost/paperight
 | jdbc.username | The database username
@@ -145,6 +147,7 @@ In the Spring-Batch-Core library’s root folder from the Maven dependencies, lo
 ### Website
 
 | Property | Value
+|---|---
 | jdbc.driver.className | com.mysql.jdbc.Driver
 | jdbc.url | The URL to the local database e.g. jdbc:mysql://localhost/paperight
 | jdbc.username | The database username
@@ -155,6 +158,7 @@ In the Spring-Batch-Core library’s root folder from the Maven dependencies, lo
 ### Server
 
 | Property | Value
+|---|---
 | jdbc.driver.className | com.mysql.jdbc.Driver
 | jdbc.url | The URL to the local database e.g. jdbc:mysql://localhost/paperight
 | jdbc.username | The database username
