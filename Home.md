@@ -1,7 +1,8 @@
-This wiki explains how a Paperight website works. We're still working on it. Paperight.com was a site for publishers and print shops to sell print-outs of books to customers on demand. (See the [story](http://story.paperight.com) and the [blog](http://blog.paperight.com).) The code for our site is open, so (with some development expertise) you can set up your own Paperight-powered network for selling books.
+Paperight.com was a site for publishers and print shops to sell print-outs of books to customers on demand. (See the [story](http://story.paperight.com) and the [blog](http://blog.paperight.com).) The code for our site is open, so (with some development expertise) you can set up your own Paperight-powered network for selling books.
 
-Note: the name 'Paperight' and its logo is trademarked. If you set up your own Paperight-powered network, you  may use our code under the terms of its AGPL licence, but you may not use the name 'Paperight' or a close variant in your own project or organisation name.
+This wiki explains how a Paperight-powered website works. Many of the articles are taken straight from our internal process docs and online help files, which were relevant to our instance of Paperight. Keep that in mind as you read them.
 
+The name 'Paperight' and its logo is trademarked. If you set up your own Paperight-powered network, you  may use our code under the terms of its AGPL licence, but you may *not* use the name 'Paperight' or a close variant in your own project or organisation name.
 
 ## Developers: server setup
 
