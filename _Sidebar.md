@@ -1,18 +1,11 @@
-## Developers: server setup
+# Setup
 
-[System setup](/Paperight/website/wiki/System-setup)
-
-## Administrators
-
-* [What does this website do?](/Paperight/website/wiki/What-does-this-website-do%3F)
-
-### Setup
-
+* [Server setup](/Paperight/website/wiki/System-setup)
 * [Configuration](/Paperight/website/wiki/Configuration)
 * [Snippet and article editing](/Paperight/website/wiki/Snippet-and-article-editing)
 * [Writing DocRaptor Compatible CSS](/Paperight/website/wiki/Writing-DocRaptor-Compatible-CSS)
 
-### Content management
+# Content management
 
 * [The publications on the website](/Paperight/website/wiki/The-publications-on-the-website)
 * [Adding documents to Paperight](/Paperight/website/wiki/Adding-documents-to-Paperight)
@@ -25,13 +18,14 @@
 * [Scrubbing HTML from epub files](/Paperight/website/wiki/Scrubbing-HTML-from-epub-files)
 * [Working with documents](/Paperight/website/wiki/Working-with-documents)
 
-### Sales management
+# Sales management
 
 * [How to add an outlet to map](/Paperight/website/wiki/How-to-add-an-outlet-to-map)
 * [Licences](/Paperight/website/wiki/Licences)
 
-## Outlet users
+# Outlet users
 
+* [What does this website do?](/Paperight/website/wiki/What-does-this-website-do%3F)
 * [Introducing the website](/Paperight/website/wiki/Introducing-the-website)
 * [Finding a publication](/Paperight/website/wiki/Finding-a-publication)
 * [Forgotten passwords](/Paperight/website/wiki/Forgotten-passwords)
@@ -50,7 +44,7 @@
 * [The publications on the website](/Paperight/website/wiki/The-publications-on-the-website)
 * [What do Paperight print outs look like?](/Paperight/website/wiki/What-do-Paperight-print-outs-look-like%3F)
 
-## Publisher users
+# Publisher users
 
 * [Publishers Guide](/Paperight/website/wiki/Publishers-Guide)
 * [Forgotten passwords](/Paperight/website/wiki/Forgotten-passwords)
@@ -62,7 +56,7 @@
 * [What do Paperight print outs look like?](/Paperight/website/wiki/What-do-Paperight-print-outs-look-like%3F)
 * [What do publishers earn?](/Paperight/website/wiki/What-do-publishers-earn%3F)
 
-## Customer users
+# Customer users
 
 * [Book catalogue](/Paperight/website/wiki/Book-catalogue)
 * [Do you have a list of books on the website?](/Paperight/website/wiki/Do-you-have-a-list-of-books-on-the-website%3F)
@@ -70,7 +64,7 @@
 * [Is buying a book this way cheaper?](/Paperight/website/wiki/Is-buying-a-book-this-way-cheaper%3F)
 * [What does an outlet's customer pay for a print out?](/Paperight/website/wiki/What-does-an-outlet%E2%80%99s-customer-pay-for-a-print-out%3F)
 
-## Other users
+# Other users
 
 * [Schools guide](/Paperight/website/wiki/Schools-guide)
 * [Sponsor's guide](/Paperight/website/wiki/Sponsor%E2%80%99s-guide)
