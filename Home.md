@@ -9,8 +9,6 @@ Note: the name 'Paperight' and its logo is trademarked. If you set up your own P
 
 ## Administrators
 
-* [What does this website do?](/Paperight/website/wiki/What-does-this-website-do%3F)
-
 ### Setup
 
 * [Configuration](/Paperight/website/wiki/Configuration)
@@ -37,6 +35,7 @@ Note: the name 'Paperight' and its logo is trademarked. If you set up your own P
 
 ## Outlet users
 
+* [What does this website do?](/Paperight/website/wiki/What-does-this-website-do%3F)
 * [Introducing the website](/Paperight/website/wiki/Introducing-the-website)
 * [Finding a publication](/Paperight/website/wiki/Finding-a-publication)
 * [Forgotten passwords](/Paperight/website/wiki/Forgotten-passwords)
